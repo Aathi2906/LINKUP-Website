@@ -6,6 +6,7 @@ export default function robots(): MetadataRoute.Robots {
       userAgent: "*",
       allow: "/",
     },
-    sitemap: "https://linkup-website-six.vercel.app/sitemap.xml",
+    sitemap: 
+      sitemap: "https://linkup-seo-test.vercel.app/sitemap.xml",
   };
 }
