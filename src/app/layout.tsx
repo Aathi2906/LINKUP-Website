@@ -6,6 +6,9 @@ import { ThemeProvider } from "@/components/theme-provider";
 const manrope = Manrope({ subsets: ["latin"], variable: "--font-manrope", display: "swap" });
 
 export const metadata: Metadata = {
+  verification: {
+  google: "9_ByyVZ-gkN_3JlJSNJCJZEJ54djg-WC0CU_2qsQfFA",
+},
   title: "LINKUP Digital Solutions — Digital experiences that move business forward",
   description:
     "LINKUP Digital Solutions connects people, services and businesses through thoughtful web development, social media, SEO and digital marketing.",
