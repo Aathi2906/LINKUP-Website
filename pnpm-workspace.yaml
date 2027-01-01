@@ -1,0 +1,12 @@
+nodeLinker: hoisted
+packageImportMethod: copy
+storeDir: ./work/pnpm-store
+fetchTimeout: 300000
+fetchRetries: 2
+supportedArchitectures:
+  os:
+    - current
+  cpu:
+    - current
+  libc:
+    - current
