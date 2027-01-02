@@ -94,7 +94,8 @@ export default function Home() {
             <span className="eyebrow"><i />INDEPENDENT DIGITAL PARTNER</span>
             <h1> SEO, Web Development & Digital Marketing for Growing Businesses/><span>connection</span><br />count.</h1>
             <p className="hero-tagline">Connect people. Connect services. Connect businesses.</p>
-            <p className="hero-description">We bring strategy, creativity and technology together to help ambitious businesses move forward with clarity.</p>
+            <p className="about-body">
+            LINKUP Digital Solutions helps businesses grow online through SEO services, web development, social media management and digital marketing. We help brands improve their online visibility, connect with customers and build a stronger digital presence.</p>
             <div className="hero-actions">
               <a className="button button-dark" href="#contact">Start a conversation <ArrowUpRight size={16} /></a>
               <a className="text-link" href="#services">Explore what we do <ArrowDown size={15} /></a>
