@@ -92,7 +92,7 @@ export default function Home() {
         <div className="hero-copy">
           <Reveal>
             <span className="eyebrow"><i />INDEPENDENT DIGITAL PARTNER</span>
-            <h1>Make every<br /><span>connection</span><br />count.</h1>
+            <h1> SEO, Web Development & Digital Marketing for Growing Businesses/><span>connection</span><br />count.</h1>
             <p className="hero-tagline">Connect people. Connect services. Connect businesses.</p>
             <p className="hero-description">We bring strategy, creativity and technology together to help ambitious businesses move forward with clarity.</p>
             <div className="hero-actions">
