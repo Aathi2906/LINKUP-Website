@@ -31,7 +31,7 @@ const services = [
   {
     number: "02",
     title: "Social media management",
-    description: "A thoughtful social presence that gives your brand a consistent voice and a reason to be remembered.",
+    description: "Build your brand online with social media management, engaging content, platform strategy and consistent audience engagement.",
     icon: Share2,
     tags: ["Strategy", "Content", "Community"],
   },
