@@ -12,6 +12,9 @@ display: "swap",
 
 export const metadata: Metadata = {
 metadataBase: new URL("https://linkup-seo-test.vercel.app"),
+  alternates: {
+  canonical: "/",
+},
 
 verification: {
 google: "9_ByyVZ-gkN_3JlJSNJCJZEJ54djg-WC0CU_2qsQfFA",
