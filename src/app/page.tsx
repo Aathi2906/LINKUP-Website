@@ -24,7 +24,7 @@ const services = [
   {
     number: "01",
     title: "Web development",
-    description: "Digital platforms with a clear point of view, built to feel effortless and work hard behind the scenes.",
+    description: "Build responsive, user-friendly websites and e-commerce platforms that strengthen your online presence and support business growth.",
     icon: Code2,
     tags: ["Websites", "Digital products", "E-commerce"],
   },
