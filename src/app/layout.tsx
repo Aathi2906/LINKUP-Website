@@ -78,6 +78,19 @@ children,
 return (
 <html lang="en" suppressHydrationWarning>
 <body className={manrope.variable}>
+  <script
+  type="application/ld+json"
+  dangerouslySetInnerHTML={{
+    __html: JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      name: "LINKUP Digital Solutions",
+      url: "https://linkup-seo-test.vercel.app/",
+      description:
+        "LINKUP Digital Solutions offers SEO, web development, social media management and digital marketing services to help businesses grow online."
+    }),
+  }}
+/>
 <ThemeProvider>{children}</ThemeProvider>
 </body>
 </html>
