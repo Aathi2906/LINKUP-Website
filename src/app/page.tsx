@@ -45,7 +45,7 @@ const services = [
   {
     number: "04",
     title: "Digital marketing",
-    description: "Joined-up campaigns that bring the message, channel and next step into focus.",
+    description: "Reach the right audience through digital marketing strategies, online advertising, campaign management and performance tracking.",
     icon: Megaphone,
     tags: ["Campaigns", "Paid media", "Analytics"],
   },
