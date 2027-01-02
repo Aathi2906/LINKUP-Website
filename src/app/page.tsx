@@ -38,7 +38,7 @@ const services = [
   {
     number: "03",
     title: "Search engine optimisation",
-    description: "Make it easier for the right people to find, understand and choose your business.",
+    description: "Improve your website's Google visibility, organic traffic and search rankings with effective SEO strategies.",
     icon: Search,
     tags: ["Technical SEO", "On-page", "Content"],
   },
