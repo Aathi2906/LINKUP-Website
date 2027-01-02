@@ -70,6 +70,8 @@ const faqs = [
   { q: "How do projects usually begin?", a: "Start with the project enquiry on this page. Share the essentials, and we can use that context to have a more useful first conversation about scope, timing and next steps." },
   { q: "How do you handle budgets and timelines?", a: "We discuss budget and timing early, then shape a scope around the priorities. Any estimate or delivery plan is confirmed together before work begins." },
   { q: "Do you provide ongoing support after launch?", a: "Ongoing support can be discussed based on what the project needs. We make the handover clear and outline any continuing work before agreeing to it." },
+  const faqs = [
+  { q: "What digital marketing services does LINKUP offer?", a: "LINKUP offers web development, SEO services, social media management and digital marketing solutions to help businesses improve their online presence and reach their target audience." },
 ];
 
 function SectionHeading({ eyebrow, title, text, tone = "dark" }: { eyebrow: string; title: React.ReactNode; text?: string; tone?: "dark" | "light" }) {
